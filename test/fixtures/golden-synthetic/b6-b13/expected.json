@@ -1,0 +1,188 @@
+{
+  "description": "Reference inventories of model.json from an independent LCA program, all switches off. Columns in the order of the sections; two columns may share a name.",
+  "cases": [
+    {
+      "experiment": "B13",
+      "product": "B13-LC",
+      "amount": 1,
+      "unit": "p",
+      "columns": ["Total", "B11-A", "XP Electricity", "B11 waste", "B10-LC"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [2, 1, 0, 0, 1]
+        },
+        {
+          "substance": "Dinitrogen monoxide",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [5, 0, 0, 5, 0]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [150, 0, 0, 50, 100]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [30, 10, 20, 0, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B13",
+      "product": "B13-LC2",
+      "amount": 1,
+      "unit": "p",
+      "columns": ["Total", "B11-A", "B13-DS"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [1, 1, 0]
+        },
+        {
+          "substance": "Dinitrogen monoxide",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [5, 0, 5]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [50, 0, 50]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [10, 10, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B6-XP",
+      "product": "B6-LC",
+      "amount": 1,
+      "unit": "p",
+      "columns": ["Total", "B6-A", "B6 waste"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [2, 2, 0]
+        },
+        {
+          "substance": "Carbon monoxide, fossil",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [10, 0, 10]
+        },
+        {
+          "substance": "Dinitrogen monoxide",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [14, 0, 14]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [60, 0, 60]
+        },
+        {
+          "substance": "Nitrogen oxides",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [1, 1, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B7-XP",
+      "product": "B7-LC",
+      "amount": 1,
+      "unit": "p",
+      "columns": ["Total", "B7-A", "B7-DS"],
+      "rows": [
+        {
+          "substance": "Ammonia",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [2.5, 0, 2.5]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [1.5, 2, -0.5]
+        },
+        {
+          "substance": "Dinitrogen monoxide",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [1.25, 0, 1.25]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [212.5, 0, 212.5]
+        },
+        {
+          "substance": "Nitrogen oxides",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [0.75, 1, -0.25]
+        }
+      ]
+    },
+    {
+      "experiment": "B7-XP",
+      "product": "B7-DS",
+      "amount": 1,
+      "unit": "p",
+      "columns": ["Total", "B7 waste L", "B7-DIS", "B7-RU"],
+      "rows": [
+        {
+          "substance": "Ammonia",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [2.5, 0, 0, 2.5]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [-500, 0, 0, -500]
+        },
+        {
+          "substance": "Dinitrogen monoxide",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [1.25, 0, 1.25, 0]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [212.5, 150, 62.5, 0]
+        },
+        {
+          "substance": "Nitrogen oxides",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [-250, 0, 0, -250]
+        }
+      ]
+    }
+  ]
+}

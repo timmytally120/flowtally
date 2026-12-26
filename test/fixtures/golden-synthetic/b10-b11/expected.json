@@ -1,0 +1,95 @@
+{
+  "description": "Reference inventories of model.json from an independent LCA program, all switches off. Columns in the order of the sections; two columns may share a name. model.json stores the lines of B11-A2 and B11-LC out of section order on purpose: the columns must follow the sections, not the stored order.",
+  "cases": [
+    {
+      "experiment": "B10",
+      "product": "B10-LC",
+      "amount": 1,
+      "unit": "p",
+      "columns": ["Total", "B10-A", "B10 waste"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [1, 1, 0]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [100, 0, 100]
+        }
+      ]
+    },
+    {
+      "experiment": "B11",
+      "product": "B11-LC",
+      "amount": 1,
+      "unit": "p",
+      "columns": ["Total", "B11-A", "XP Electricity", "B11 waste"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [1, 1, 0, 0]
+        },
+        {
+          "substance": "Dinitrogen monoxide",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [5, 0, 0, 5]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [50, 0, 0, 50]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [30, 10, 20, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B11 step 5",
+      "product": "B11-A2",
+      "amount": 1,
+      "unit": "p",
+      "columns": ["Total", "XP Material", "XP Material", "XP Electricity"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [3, 1, 2, 0]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [10, 0, 0, 10]
+        }
+      ]
+    },
+    {
+      "experiment": "B11 step 6",
+      "product": "B11-P",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "B11-P", "XP Material", "XP Material"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [3, 0, 1, 2]
+        }
+      ]
+    }
+  ]
+}

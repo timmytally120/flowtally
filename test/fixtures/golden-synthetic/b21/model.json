@@ -1,0 +1,144 @@
+{
+  "description": "Made-up processes. XW incineration is a waste treatment of 1 kg that emits 0.2 kg Carbon dioxide, fossil and has 2 MJ of XW heat as an avoided product. XW heat (1 MJ) emits 0.07 kg Carbon dioxide, fossil and 0.001 kg Sulfur dioxide. XW user (1 kg) emits 0.5 kg Carbon dioxide, fossil and sends 1 kg to XW incineration.",
+  "units": [
+    {
+      "name": "kg",
+      "factor": 1,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "g",
+      "factor": 0.001,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "MJ",
+      "factor": 1,
+      "referenceUnit": "MJ",
+      "quantity": "Energy",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    }
+  ],
+  "libraries": [
+    {
+      "name": "EXAMPLE",
+      "parameters": [],
+      "processes": [
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "XW heat",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "XW heat",
+              "amount": 1,
+              "unit": "MJ",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example energy"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 0.07,
+              "unit": "kg"
+            },
+            {
+              "section": "emissionsToAir",
+              "substance": "Sulfur dioxide",
+              "subCompartment": "(unspecified)",
+              "amount": 0.001,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Waste treatment",
+          "name": "XW incineration",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [],
+          "wasteOutput": {
+            "kind": "treatment",
+            "name": "XW incineration",
+            "amount": 1,
+            "unit": "kg",
+            "wasteType": "All waste types",
+            "category": "example waste treatment"
+          },
+          "technosphere": [
+            { "section": "avoidedProducts", "name": "XW heat", "amount": 2, "unit": "MJ" }
+          ],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 0.2,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "XW user",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "XW user",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [
+            { "section": "wasteToTreatment", "name": "XW incineration", "amount": 1, "unit": "kg" }
+          ],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 0.5,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "stages": []
+    }
+  ]
+}

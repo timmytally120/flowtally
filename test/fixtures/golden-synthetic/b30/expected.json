@@ -1,0 +1,35 @@
+{
+  "description": "Reference inventories of model.json from an independent LCA program, all switches off. Columns in the order of the sections; two columns may share a name.",
+  "cases": [
+    {
+      "experiment": "B30-before",
+      "product": "B30-U",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "B30-U", "B30-P"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [2, 0, 2]
+        }
+      ]
+    },
+    {
+      "experiment": "B30-after",
+      "product": "B30-U",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "B30-U", "B30-P"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [2, 0, 2]
+        }
+      ]
+    }
+  ]
+}

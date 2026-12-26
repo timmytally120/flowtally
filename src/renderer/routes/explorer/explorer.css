@@ -1,0 +1,165 @@
+.exp-side {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+}
+
+.exp-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.exp-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.exp-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.exp-target {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.exp-target .select {
+  flex: 1;
+  min-width: 0;
+}
+
+.exp-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.exp-note {
+  margin: 8px 4px;
+  font-size: 12px;
+}
+
+.exp-node-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.exp-node-sub {
+  font-size: 11px;
+}
+
+.exp-results {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.exp-result {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 5px 8px;
+  border-radius: var(--radius);
+  color: var(--color-text);
+  text-decoration: none;
+  /* Shift+click selects a range of results, not their text. */
+  user-select: none;
+}
+
+.exp-result:hover {
+  background: var(--color-row-hover);
+}
+
+.exp-result:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: -2px;
+}
+
+.exp-result-selected,
+.exp-result-selected:hover {
+  background: var(--color-row-selected);
+}
+
+.exp-result-name {
+  font-size: 13px;
+}
+
+.exp-result-meta {
+  font-size: 11px;
+}
+
+/* Home */
+.exp-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.exp-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.exp-card-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.exp-card-counts {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: start;
+  gap: 2px 12px;
+  margin: 0;
+  font-size: 12px;
+}
+
+.exp-card-counts dd {
+  margin: 0;
+  text-align: right;
+}
+
+.exp-result-badge {
+  margin-left: 6px;
+  vertical-align: 1px;
+}
+
+/* The New project… form takes a row of its own in the actions pane. */
+.exp-actions-row .new-project {
+  flex: 1 1 100%;
+}
+
+.exp-card-links {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.exp-empty-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 8px;
+}

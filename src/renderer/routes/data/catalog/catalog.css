@@ -1,0 +1,157 @@
+.cat-page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cat-intro {
+  margin: 0;
+}
+
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 12px;
+}
+
+.cat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.cat-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cat-name {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.cat-status-complete {
+  color: var(--color-success);
+}
+
+.cat-status-failed {
+  color: var(--color-error);
+}
+
+.cat-facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 2px 12px;
+  margin: 0;
+}
+
+.cat-facts dt {
+  color: var(--color-muted);
+}
+
+.cat-facts dd {
+  margin: 0;
+}
+
+.cat-more summary {
+  cursor: pointer;
+  color: var(--color-accent);
+}
+
+.cat-progress-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cat-progress {
+  height: 8px;
+  background: var(--color-border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.cat-progress-bar {
+  height: 100%;
+  background: var(--color-accent);
+}
+
+.cat-progress-bar[data-indeterminate='true'] {
+  opacity: 0.5;
+}
+
+.cat-files {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cat-file {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.cat-file-name {
+  font-family: var(--font-mono);
+  word-break: break-all;
+}
+
+.cat-file-error {
+  color: var(--color-error);
+}
+
+.cat-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.cat-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgb(0 0 0 / 40%);
+}
+
+.cat-dialog {
+  width: min(480px, calc(100vw - 32px));
+  padding: 16px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-pop);
+}
+
+.cat-dialog h3 {
+  margin: 0 0 4px;
+}
+
+.cat-accept {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.cat-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}

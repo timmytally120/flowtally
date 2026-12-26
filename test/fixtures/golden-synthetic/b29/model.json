@@ -1,0 +1,173 @@
+{
+  "description": "Three made-up processes with three products of 1 kg each and 3 kg Carbon dioxide, fossil. The allocations add up to 99.9999999 % (B29-A), 99.9999 % (B29-B) and 99.99 % (B29-C).",
+  "units": [
+    {
+      "name": "kg",
+      "factor": 1,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "g",
+      "factor": 0.001,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    }
+  ],
+  "libraries": [
+    {
+      "name": "EXAMPLE",
+      "parameters": [],
+      "processes": [
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B29-A1",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 33.3333333,
+              "wasteType": "not defined",
+              "category": "example material"
+            },
+            {
+              "name": "B29-A2",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 33.3333333,
+              "wasteType": "not defined",
+              "category": "example material"
+            },
+            {
+              "name": "B29-A3",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 33.3333333,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 3,
+              "unit": "kg"
+            }
+          ],
+          "name": "B29-A"
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B29-B1",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 33.3333,
+              "wasteType": "not defined",
+              "category": "example material"
+            },
+            {
+              "name": "B29-B2",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 33.3333,
+              "wasteType": "not defined",
+              "category": "example material"
+            },
+            {
+              "name": "B29-B3",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 33.3333,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 3,
+              "unit": "kg"
+            }
+          ],
+          "name": "B29-B"
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B29-C1",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 33.33,
+              "wasteType": "not defined",
+              "category": "example material"
+            },
+            {
+              "name": "B29-C2",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 33.33,
+              "wasteType": "not defined",
+              "category": "example material"
+            },
+            {
+              "name": "B29-C3",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 33.33,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 3,
+              "unit": "kg"
+            }
+          ],
+          "name": "B29-C"
+        }
+      ],
+      "stages": []
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "description": "Second import: the same database parameter `grid`, now 5, with an unrelated made-up process.",
+  "units": [
+    {
+      "name": "kg",
+      "factor": 1,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "g",
+      "factor": 0.001,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    }
+  ],
+  "libraries": [
+    {
+      "name": "EXAMPLE",
+      "parameters": [
+        {
+          "kind": "input",
+          "scope": "database",
+          "name": "grid",
+          "value": 5,
+          "hidden": false
+        }
+      ],
+      "processes": [
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "B24 other",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B24 other",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Methane, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 1,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "stages": []
+    }
+  ]
+}

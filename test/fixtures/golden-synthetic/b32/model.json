@@ -1,0 +1,286 @@
+{
+  "description": "First set of values (Regional): a made-up life cycle whose transport depends on its own input parameter `dist` (500) through comparisons, and whose assembly uses the project parameter `grade` (3). The three models differ only in these two values.",
+  "units": [
+    {
+      "name": "kg",
+      "factor": 1,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "g",
+      "factor": 0.001,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "tkm",
+      "factor": 1,
+      "referenceUnit": "tkm",
+      "quantity": "Transport",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "p",
+      "factor": 1,
+      "referenceUnit": "p",
+      "quantity": "Amount",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    }
+  ],
+  "libraries": [
+    {
+      "name": "EXAMPLE",
+      "parameters": [
+        {
+          "kind": "input",
+          "scope": "project",
+          "name": "grade",
+          "value": 3,
+          "hidden": false
+        }
+      ],
+      "processes": [
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "B32 material",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B32 material",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Dinitrogen monoxide",
+              "subCompartment": "(unspecified)",
+              "amount": 1,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Transport",
+          "name": "B32 van",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B32 van",
+              "amount": 1,
+              "unit": "tkm",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example transport"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Methane, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 0.001,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Transport",
+          "name": "B32 lorry",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B32 lorry",
+              "amount": 1,
+              "unit": "tkm",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example transport"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 0.001,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Transport",
+          "name": "B32 ship",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B32 ship",
+              "amount": 1,
+              "unit": "tkm",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example transport"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Sulfur dioxide",
+              "subCompartment": "(unspecified)",
+              "amount": 0.001,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "stageType": "assembly",
+          "unverified": false,
+          "parameters": [],
+          "products": [
+            {
+              "name": "B32 AS",
+              "amount": 1,
+              "unit": "p",
+              "category": "example assembly"
+            }
+          ],
+          "lines": [
+            {
+              "section": "materialsAssemblies",
+              "name": "B32 material",
+              "amount": "grade",
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "stageType": "life cycle",
+          "unverified": false,
+          "parameters": [
+            {
+              "kind": "input",
+              "scope": "process",
+              "name": "mass",
+              "value": 2,
+              "hidden": false
+            },
+            {
+              "kind": "input",
+              "scope": "process",
+              "name": "dist",
+              "value": 500,
+              "hidden": false
+            },
+            {
+              "kind": "calculated",
+              "scope": "process",
+              "name": "transport",
+              "expression": "mass*dist",
+              "hidden": false
+            },
+            {
+              "kind": "calculated",
+              "scope": "process",
+              "name": "local",
+              "expression": "dist<=150",
+              "hidden": false
+            },
+            {
+              "kind": "calculated",
+              "scope": "process",
+              "name": "regional",
+              "expression": "dist>150 and dist<600",
+              "hidden": false
+            },
+            {
+              "kind": "calculated",
+              "scope": "process",
+              "name": "abroad",
+              "expression": "dist>=600",
+              "hidden": false
+            }
+          ],
+          "products": [
+            {
+              "name": "B32 LC",
+              "amount": 1,
+              "unit": "p",
+              "category": "example life cycle"
+            }
+          ],
+          "lines": [
+            {
+              "section": "assembly",
+              "name": "B32 AS",
+              "amount": 1,
+              "unit": "p"
+            },
+            {
+              "section": "processes",
+              "name": "B32 van",
+              "amount": "transport*local",
+              "unit": "tkm"
+            },
+            {
+              "section": "processes",
+              "name": "B32 lorry",
+              "amount": "transport*regional",
+              "unit": "tkm"
+            },
+            {
+              "section": "processes",
+              "name": "B32 ship",
+              "amount": "transport*abroad",
+              "unit": "tkm"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

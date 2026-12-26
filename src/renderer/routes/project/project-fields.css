@@ -1,0 +1,30 @@
+/* A project's pages of texts: Goal and scope, Interpretation; prefix gs-. */
+.gs-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 1100px;
+}
+
+.gs-group h2 {
+  margin: 0 0 4px;
+  font-size: 14px;
+}
+
+.gs-intro {
+  margin: 0 0 8px;
+}
+
+.gs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.gs-wide {
+  grid-column: 1 / -1;
+}
+
+.gs-note {
+  font-size: 12px;
+}

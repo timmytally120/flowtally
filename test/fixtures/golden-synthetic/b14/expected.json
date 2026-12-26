@@ -1,0 +1,20 @@
+{
+  "description": "Reference inventories of model.json from an independent LCA program, all switches off. Columns in the order of the sections; two columns may share a name.",
+  "cases": [
+    {
+      "experiment": "B14",
+      "product": "XP Names",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "XP Names"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [2, 2]
+        }
+      ]
+    }
+  ]
+}

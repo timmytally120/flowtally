@@ -1,0 +1,133 @@
+{
+  "description": "Made-up processes. XA single has one product at 60 % allocation, XA zero one product at 0 %, XA pair two products at 60 % and 40 %. Each emits 1 kg Carbon dioxide, fossil per kg.",
+  "units": [
+    {
+      "name": "kg",
+      "factor": 1,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "g",
+      "factor": 0.001,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    }
+  ],
+  "libraries": [
+    {
+      "name": "EXAMPLE",
+      "parameters": [],
+      "processes": [
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "XA single",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "XA single",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 60,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 1,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "XA zero",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "XA zero",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 0,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 1,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "XA pair",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "XA main",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 60,
+              "wasteType": "not defined",
+              "category": "example material"
+            },
+            {
+              "name": "XA co",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 40,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 1,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "stages": []
+    }
+  ]
+}

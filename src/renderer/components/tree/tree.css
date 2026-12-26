@@ -1,0 +1,72 @@
+.tree {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+}
+
+.tree-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 26px;
+  padding-right: 6px;
+  border-radius: var(--radius);
+  cursor: pointer;
+  color: var(--color-text);
+  user-select: none;
+}
+
+.tree-row:hover {
+  background: var(--color-row-hover);
+}
+
+.tree-row:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: -2px;
+}
+
+.tree-row-selected,
+.tree-row-selected:hover {
+  background: var(--color-row-selected);
+}
+
+.tree-twisty {
+  flex: none;
+  width: 14px;
+  text-align: center;
+  color: var(--color-muted);
+  font-size: 11px;
+}
+
+.tree-label {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tree-note {
+  cursor: default;
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+.tree-note:hover {
+  background: none;
+}
+
+.tree-note-error {
+  color: var(--color-error);
+}
+
+.tree-more {
+  color: var(--color-accent);
+}
+
+/* The open row of a multi-selection tree, when it is not one of the selected rows. */
+.tree-row-open:not(.tree-row-selected) {
+  box-shadow: inset 2px 0 0 var(--color-accent);
+}

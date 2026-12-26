@@ -1,0 +1,138 @@
+{
+  "description": "A made-up process with two made-up inputs and an emission of its own, each with a substance of its own.",
+  "units": [
+    {
+      "name": "kg",
+      "factor": 1,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "g",
+      "factor": 0.001,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    }
+  ],
+  "libraries": [
+    {
+      "name": "EXAMPLE",
+      "parameters": [],
+      "processes": [
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "B25-P",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B25-P",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [
+            {
+              "section": "materialsFuels",
+              "name": "B25-A",
+              "amount": 2,
+              "unit": "kg"
+            },
+            {
+              "section": "materialsFuels",
+              "name": "B25-B",
+              "amount": 4,
+              "unit": "kg"
+            }
+          ],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Methane, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 0.1,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "B25-A",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B25-A",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 1,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "B25-B",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B25-B",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Sulfur dioxide",
+              "subCompartment": "(unspecified)",
+              "amount": 0.5,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "stages": []
+    }
+  ]
+}

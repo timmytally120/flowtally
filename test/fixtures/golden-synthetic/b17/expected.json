@@ -1,0 +1,68 @@
+{
+  "description": "Reference inventories of model.json from an independent LCA program, all switches off. Columns in the order of the sections; two columns may share a name.",
+  "cases": [
+    {
+      "experiment": "B17",
+      "product": "XL-U",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["XL-U"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [1.1111111]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [555.55555]
+        }
+      ]
+    },
+    {
+      "experiment": "B17",
+      "product": "XL-S",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["XL-S"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [1.1111111]
+        }
+      ]
+    },
+    {
+      "experiment": "B17",
+      "product": "XL-P",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "XL-P", "XL-U"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [1.1111111, 0, 1.1111111]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [555.55555, 0, 555.55555]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [1, 1, 0]
+        }
+      ]
+    }
+  ]
+}

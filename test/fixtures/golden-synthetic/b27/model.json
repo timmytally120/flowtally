@@ -1,0 +1,77 @@
+{
+  "description": "One made-up process with three emissions, one per impact category of the made-up method B27-M.",
+  "units": [
+    {
+      "name": "kg",
+      "factor": 1,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "g",
+      "factor": 0.001,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    }
+  ],
+  "libraries": [
+    {
+      "name": "EXAMPLE",
+      "parameters": [],
+      "processes": [
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "B27-P",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B27-P",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 2,
+              "unit": "kg"
+            },
+            {
+              "section": "emissionsToAir",
+              "substance": "Sulfur dioxide",
+              "subCompartment": "(unspecified)",
+              "amount": 3,
+              "unit": "kg"
+            },
+            {
+              "section": "emissionsToAir",
+              "substance": "Methane, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 5,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "stages": []
+    }
+  ]
+}

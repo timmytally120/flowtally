@@ -1,0 +1,126 @@
+{
+  "description": "The made-up method B27-M: three impact categories (two of them listed under two damage categories, with different factors), three damage categories and one normalisation-weighting set of ones.",
+  "method": {
+    "name": "B27-M",
+    "useDamage": true,
+    "useNormalization": true,
+    "useWeighting": true,
+    "useAddition": true,
+    "weightingUnit": "Pt",
+    "impactCategories": [
+      {
+        "name": "B27-GW",
+        "unit": "kg CO2 eq",
+        "factors": [
+          {
+            "compartment": "air",
+            "subCompartment": "(unspecified)",
+            "substance": "Carbon dioxide, fossil",
+            "value": 1,
+            "unit": "kg"
+          }
+        ]
+      },
+      {
+        "name": "B27-AC",
+        "unit": "kg SO2 eq",
+        "factors": [
+          {
+            "compartment": "air",
+            "subCompartment": "(unspecified)",
+            "substance": "Sulfur dioxide",
+            "value": 1,
+            "unit": "kg"
+          }
+        ]
+      },
+      {
+        "name": "B27-ME",
+        "unit": "kg CH4 eq",
+        "factors": [
+          {
+            "compartment": "air",
+            "subCompartment": "(unspecified)",
+            "substance": "Methane, fossil",
+            "value": 1,
+            "unit": "kg"
+          }
+        ]
+      }
+    ],
+    "damageCategories": [
+      {
+        "name": "B27-K",
+        "unit": "B27 k",
+        "factors": [
+          {
+            "impactCategory": "B27-GW",
+            "factor": 10
+          },
+          {
+            "impactCategory": "B27-ME",
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "name": "B27-T",
+        "unit": "B27 t",
+        "factors": [
+          {
+            "impactCategory": "B27-GW",
+            "factor": 100
+          },
+          {
+            "impactCategory": "B27-AC",
+            "factor": 10
+          }
+        ]
+      },
+      {
+        "name": "B27-C",
+        "unit": "B27 c",
+        "factors": [
+          {
+            "impactCategory": "B27-AC",
+            "factor": 100
+          }
+        ]
+      }
+    ],
+    "nwSets": [
+      {
+        "name": "B27-NW",
+        "level": "damage",
+        "normalization": [
+          {
+            "category": "B27-K",
+            "value": 1
+          },
+          {
+            "category": "B27-T",
+            "value": 1
+          },
+          {
+            "category": "B27-C",
+            "value": 1
+          }
+        ],
+        "weighting": [
+          {
+            "category": "B27-K",
+            "value": 1
+          },
+          {
+            "category": "B27-T",
+            "value": 1
+          },
+          {
+            "category": "B27-C",
+            "value": 1
+          }
+        ]
+      }
+    ]
+  }
+}

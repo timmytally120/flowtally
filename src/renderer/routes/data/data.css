@@ -1,0 +1,24 @@
+/* Data screen shell (prefix dat-). The tabs reuse the global .tabs/.tab styles. */
+.dat-screen {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  box-sizing: border-box;
+}
+
+.dat-tab {
+  text-decoration: none;
+}
+
+.dat-tab-active {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+  font-weight: 600;
+}
+
+.dat-body {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}

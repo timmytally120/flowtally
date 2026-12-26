@@ -1,0 +1,91 @@
+/* Import diagnostics viewer (prefix diag-). */
+.diag {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.diag-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.diag-text {
+  flex: 1;
+  min-width: 140px;
+}
+
+.diag-notes {
+  margin: 0;
+  font-size: 12px;
+  color: var(--color-muted);
+}
+
+.diag-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 28px;
+  padding: 0 8px;
+  box-sizing: border-box;
+  font-size: 12px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.diag-sev {
+  flex: none;
+  min-width: 56px;
+  text-align: center;
+  padding: 0 6px;
+  border-radius: 10px;
+  font-size: 11px;
+  line-height: 18px;
+  background: var(--color-surface-2);
+  color: var(--color-muted);
+}
+
+.diag-sev-error {
+  background: var(--color-error-bg);
+  color: var(--color-error);
+}
+
+.diag-sev-warning {
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+}
+
+.diag-code {
+  flex: none;
+  font-family: var(--font-mono);
+}
+
+.diag-rownum {
+  flex: none;
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+}
+
+.diag-item {
+  flex: none;
+  max-width: 24%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.diag-msg {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.diag-empty {
+  margin: 0;
+  padding: 8px;
+}

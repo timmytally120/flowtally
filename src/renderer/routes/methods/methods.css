@@ -1,0 +1,247 @@
+.mth-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+.mth-group-title {
+  margin: 12px 0 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--color-muted);
+}
+
+.mth-item {
+  display: flex;
+  flex-direction: column;
+  padding: 5px 8px;
+  border-radius: var(--radius);
+  color: var(--color-text);
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.mth-item:hover {
+  background: var(--color-row-hover);
+}
+
+.mth-item:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: -2px;
+}
+
+.mth-item[aria-current='page'] {
+  background: var(--color-row-selected);
+}
+
+.mth-cat {
+  font-size: 11px;
+}
+
+.mth-note {
+  margin: 10px 4px;
+}
+
+.mth-detail h3 {
+  margin: 20px 0 8px;
+  font-size: 14px;
+}
+
+.mth-title {
+  margin: 0 0 4px;
+  font-size: 20px;
+}
+
+.mth-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mth-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.mth-step {
+  padding: 3px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  color: var(--color-muted);
+  text-decoration: line-through;
+}
+
+.mth-step-on {
+  border-color: var(--color-accent);
+  background: var(--color-accent-bg);
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.mth-detail h4 {
+  margin: 0 0 6px;
+  font-size: 13px;
+}
+
+/* The impact category whose factors are open. */
+.mth-ic-on td {
+  background: var(--color-row-selected);
+}
+
+.mth-ic-action {
+  width: 1%;
+  white-space: nowrap;
+}
+
+/* One impact category's factors (read-only, virtualised). */
+.mth-factors {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.mth-factor-row {
+  display: grid;
+  grid-template-columns: minmax(160px, 3fr) 100px minmax(120px, 2fr) 110px 110px 60px;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  padding: 0 8px;
+  font-size: 13px;
+}
+
+.mth-factor-row-loc {
+  grid-template-columns: minmax(160px, 3fr) 100px minmax(120px, 2fr) 110px 70px 110px 60px;
+}
+
+.mth-factor-row > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mth-factor-row .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.mth-factor-head {
+  padding-top: 4px;
+  padding-bottom: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+/* Damage categories and NW sets: one small table each. */
+.mth-blocks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.mth-block {
+  min-width: 260px;
+}
+
+/* A damage factor of an impact category that a later damage category counts. */
+.mth-not-counted td {
+  color: var(--color-muted);
+}
+
+.mth-not-counted-note {
+  font-size: 11px;
+}
+
+/* Copy to project, Delete method. */
+.mth-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0 4px;
+}
+
+.mth-copy,
+.mth-confirm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.mth-copy label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 12px;
+}
+
+.mth-copy .input {
+  min-width: 260px;
+}
+
+.mth-confirm {
+  align-items: center;
+}
+
+/* A project method's factor rows get Edit and Delete. */
+.mth-factor-row-edit {
+  grid-template-columns: minmax(120px, 3fr) 80px minmax(100px, 2fr) 100px 90px 50px 104px;
+}
+
+.mth-factor-row-edit.mth-factor-row-loc {
+  grid-template-columns: minmax(120px, 3fr) 80px minmax(100px, 2fr) 90px 60px 90px 50px 104px;
+}
+
+.mth-factor-row > .mth-factor-actions {
+  display: flex;
+  gap: 4px;
+  justify-content: flex-end;
+  overflow: visible;
+}
+
+.mth-factor-actions .btn-small {
+  padding: 0 6px;
+  line-height: 20px;
+}
+
+/* The form that adds or edits one factor. */
+.mth-factor-form {
+  display: grid;
+  grid-template-columns: minmax(200px, 3fr) 130px minmax(130px, 2fr) 110px 90px auto;
+  gap: 8px;
+  align-items: end;
+  margin: 8px 0;
+  padding: 8px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.mth-factor-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  font-size: 12px;
+}
+
+.mth-factor-form .num {
+  text-align: right;
+}
+
+.mth-ff-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.mth-ff-note {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 12px;
+}

@@ -1,0 +1,28 @@
+/** Extra test ids of the methods screens (the shared file has only the list ones). */
+export const METHOD_TEST_IDS = {
+  step: 'method-step',
+  impactCategory: 'method-impact-category',
+  damageCategory: 'method-damage-category',
+  notCounted: 'method-damage-not-counted',
+  nwSet: 'method-nw-set',
+  showFactors: 'method-show-factors',
+  factors: 'method-factors',
+  factorRow: 'method-factor-row',
+  // Copying and editing.
+  copyMethod: 'method-copy',
+  copyForm: 'method-copy-form',
+  copyName: 'method-copy-name',
+  copyConfirm: 'method-copy-confirm',
+  deleteMethod: 'method-delete',
+  editableNote: 'method-editable-note',
+  addFactor: 'method-add-factor',
+  factorForm: 'method-factor-form',
+  factorSubstance: 'method-factor-substance',
+  factorCompartment: 'method-factor-compartment',
+  factorSubCompartment: 'method-factor-sub-compartment',
+  factorValue: 'method-factor-value',
+  factorUnit: 'method-factor-unit',
+  factorSave: 'method-factor-save',
+  editFactor: 'method-edit-factor',
+  deleteFactor: 'method-delete-factor',
+} as const;

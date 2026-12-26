@@ -1,0 +1,98 @@
+{
+  "description": "The made-up method B25-M: two impact categories, two damage categories and one normalisation-weighting set, all with round factors.",
+  "method": {
+    "name": "B25-M",
+    "useDamage": true,
+    "useNormalization": true,
+    "useWeighting": true,
+    "useAddition": true,
+    "weightingUnit": "Pt",
+    "impactCategories": [
+      {
+        "name": "B25-GW",
+        "unit": "kg CO2 eq",
+        "factors": [
+          {
+            "compartment": "air",
+            "subCompartment": "(unspecified)",
+            "substance": "Carbon dioxide, fossil",
+            "value": 1,
+            "unit": "kg"
+          },
+          {
+            "compartment": "air",
+            "subCompartment": "(unspecified)",
+            "substance": "Methane, fossil",
+            "value": 28,
+            "unit": "kg"
+          }
+        ]
+      },
+      {
+        "name": "B25-AC",
+        "unit": "kg SO2 eq",
+        "factors": [
+          {
+            "compartment": "air",
+            "subCompartment": "(unspecified)",
+            "substance": "Sulfur dioxide",
+            "value": 1,
+            "unit": "kg"
+          }
+        ]
+      }
+    ],
+    "damageCategories": [
+      {
+        "name": "B25-H",
+        "unit": "B25 h",
+        "factors": [
+          {
+            "impactCategory": "B25-GW",
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "name": "B25-E",
+        "unit": "B25 e",
+        "factors": [
+          {
+            "impactCategory": "B25-GW",
+            "factor": 1
+          },
+          {
+            "impactCategory": "B25-AC",
+            "factor": 3
+          }
+        ]
+      }
+    ],
+    "nwSets": [
+      {
+        "name": "B25-NW",
+        "level": "damage",
+        "normalization": [
+          {
+            "category": "B25-H",
+            "value": 0.5
+          },
+          {
+            "category": "B25-E",
+            "value": 0.1
+          }
+        ],
+        "weighting": [
+          {
+            "category": "B25-H",
+            "value": 10
+          },
+          {
+            "category": "B25-E",
+            "value": 20
+          }
+        ]
+      }
+    ]
+  }
+}

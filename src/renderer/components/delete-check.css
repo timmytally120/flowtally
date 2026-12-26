@@ -1,0 +1,32 @@
+/* What Delete shows: a refusal with what uses the item, or the question (prefix del-). */
+.del-check {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  font-size: 13px;
+}
+
+.del-check p,
+.del-check ul {
+  margin: 0;
+}
+
+.del-check ul {
+  padding-left: 18px;
+}
+
+.del-refused,
+.del-question {
+  color: var(--color-error);
+}
+
+.del-list {
+  max-height: 180px;
+  overflow: auto;
+}
+
+.del-buttons {
+  display: flex;
+  gap: 6px;
+}

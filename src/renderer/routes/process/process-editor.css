@@ -1,0 +1,261 @@
+.pe-screen {
+  max-width: 1400px;
+}
+
+.pe-header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  padding: 8px 0;
+  background: var(--color-bg);
+}
+
+/* The name gives way first, down to its minimum; then the header wraps, so Save stays in view. */
+.pe-header > :not(.pe-name) {
+  flex-shrink: 0;
+}
+
+/* The name takes the free space, which keeps Revert and Save at the right edge. */
+.pe-header > .toolbar-spacer {
+  flex-grow: 0;
+}
+
+.pe-name {
+  flex: 1 1 0;
+  min-width: 120px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* A new process is being named: a long library name must not take the room. */
+.pe-name-new {
+  min-width: 200px;
+}
+
+.pe-library {
+  max-width: 140px;
+}
+
+.pe-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pe-dirty {
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+}
+
+/* Keeps its slot while the draft is clean. */
+.pe-dirty-off {
+  visibility: hidden;
+}
+
+.pe-check {
+  align-self: end;
+  padding-bottom: 6px;
+}
+
+.pe-section {
+  margin: 0 0 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.pe-section .pe-section {
+  margin: 12px 0 0;
+}
+
+.pe-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  background: var(--color-surface);
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.pe-collapse {
+  border: 0;
+  background: none;
+  color: var(--color-text);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 2px 4px;
+}
+
+.pe-section-body {
+  padding: 8px 10px 10px;
+}
+
+.pe-subhead {
+  margin: 12px 0 4px;
+  font-size: 13px;
+  color: var(--color-muted);
+}
+
+.pe-sum {
+  font-size: 12px;
+  color: var(--color-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.pe-bad {
+  color: var(--color-error);
+  font-weight: 600;
+}
+
+.pe-unc-toggle {
+  font-size: 12px;
+  color: var(--color-muted);
+}
+
+/* Rows are grids so every section shares column rhythm; cells shrink instead of overflowing. */
+.pe-row {
+  display: grid;
+  gap: 6px;
+  align-items: start;
+  padding: 3px 0;
+}
+
+.pe-row-tech {
+  grid-template-columns: minmax(0, 2fr) 110px 96px minmax(0, 1.5fr) auto;
+}
+
+.pe-row-elem {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr) 110px 96px minmax(0, 1.5fr) auto;
+}
+
+/* Name, Amount, Unit, Allocation %, Waste type, Category, Comment, actions. */
+.pe-row-product {
+  grid-template-columns:
+    minmax(0, 3fr) 100px 96px 100px 120px minmax(0, 1.2fr) minmax(0, 1fr)
+    auto;
+}
+
+/* Name, Amount, Unit, Waste type, Category, Comment. */
+.pe-row-wasteout {
+  grid-template-columns: minmax(0, 3fr) 100px 96px 120px minmax(0, 1.2fr) minmax(0, 1fr);
+}
+
+.pe-row-frac-sep {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) 110px minmax(0, 1.5fr) auto;
+}
+
+.pe-row-frac {
+  grid-template-columns: minmax(0, 2fr) 110px minmax(0, 1.5fr) auto;
+}
+
+.pe-row-pin {
+  grid-template-columns: minmax(0, 1.2fr) 130px 90px minmax(0, 1.5fr) auto;
+}
+
+.pe-row-pcalc {
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 2fr) minmax(0, 1.5fr) auto;
+}
+
+.pe-row-doc {
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 2fr) auto;
+}
+
+.pe-row-meta {
+  grid-template-columns: 200px minmax(0, 1fr) auto;
+}
+
+.pe-head {
+  padding: 0 0 2px;
+  font-size: 12px;
+  color: var(--color-muted);
+}
+
+.pe-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.pe-cell > .input,
+.pe-cell > .select,
+.pe-cell > .textarea {
+  width: 100%;
+}
+
+.pe-meta-value {
+  min-height: 30px;
+}
+
+.pe-actions {
+  display: flex;
+  gap: 2px;
+  white-space: nowrap;
+}
+
+.pe-unc {
+  grid-column: 1 / -1;
+  padding-left: 12px;
+  border-left: 2px solid var(--color-border);
+}
+
+.pe-unc-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: start;
+}
+
+.pe-unc-fields .pe-cell {
+  width: 120px;
+}
+
+.pe-typeahead {
+  position: relative;
+}
+
+.pe-typeahead > .input {
+  width: 100%;
+}
+
+.pe-suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 20;
+  width: max-content;
+  min-width: 100%;
+  max-width: 480px;
+  max-height: 260px;
+  margin: 2px 0 0;
+  padding: 2px 0;
+  overflow-y: auto;
+  list-style: none;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-pop);
+}
+
+.pe-suggestion {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.pe-suggestion:hover,
+.pe-suggestion-active {
+  background: var(--color-row-hover);
+}
+
+.pe-suggestion-active {
+  background: var(--color-row-selected);
+}
+
+.pe-collapse:focus-visible,
+.pe-suggestion:focus-visible {
+  outline: 2px solid var(--color-focus);
+}

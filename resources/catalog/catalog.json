@@ -1,0 +1,322 @@
+{
+  "checkedOn": "2026-10-13",
+  "entries": [
+    {
+      "id": "uslci",
+      "name": "US LCI Database (USLCI)",
+      "publisher": "NLR (formerly NREL) / Federal LCA Commons",
+      "version": "v1.2026-09.0",
+      "format": "olca-jsonld",
+      "access": "convert-in-openLCA",
+      "landingUrl": "https://www.lcacommons.gov/lca-collaboration/National_Renewable_Energy_Laboratory/USLCI_Database_Public/datasets",
+      "files": [
+        {
+          "name": "uslci_v1.2026-09.0_olca2_7_1.zolca",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/uslci-content/dev/downloads/uslci_v1.2026-09.0_olca2_7_1.zolca",
+          "size": 21123149
+        }
+      ],
+      "licence": {
+        "name": "US Government work (see Federal LCA Commons terms)",
+        "url": "https://www.lcacommons.gov/about",
+        "summary": "USLCI is published by a US federal laboratory for free public use. The exact data terms were not stated on pages the checker could read; read the Federal LCA Commons terms before relying on them.",
+        "requiresAcceptance": true,
+        "notes": "The MIT licence of the FLCAC-admin/uslci-content GitHub repository covers that repository's supporting content, not necessarily the data."
+      },
+      "notes": "The JSON-LD zip (what the user already has) is downloaded in the browser from the Federal LCA Commons repository page; no stable direct file URL was found. GitHub only offers .zolca (openLCA database export) per quarterly release, listed here for reference. lcacommons.gov resolved on 2026-10-13 (the earlier DNS failure did not recur)."
+    },
+    {
+      "id": "useeio",
+      "name": "USEEIO (US environmentally-extended input-output models)",
+      "publisher": "US EPA",
+      "version": "v2.5",
+      "format": "other",
+      "access": "manual",
+      "landingUrl": "https://catalog.data.gov/dataset/useeio-v2-5-models",
+      "files": [],
+      "licence": {
+        "name": "US Government work / data.gov open data",
+        "url": "https://www.usa.gov/government-works",
+        "summary": "Works of the US federal government are generally in the public domain in the United States. Check the data.gov record for any additional statement.",
+        "requiresAcceptance": true,
+        "notes": "Taken from the general US Government works rule; the data.gov record itself could not be read."
+      },
+      "notes": "Models are published as Excel/modelspec files on data.gov, not as prebuilt JSON-LD. The USEPA/useeio repository (https://github.com/USEPA/useeio, tag USEEIOv2.5) holds the openLCA export script (olca/u2o.py) and release notes; no downloadable asset was found. No stable direct file URL verified."
+    },
+    {
+      "id": "agribalyse-3",
+      "name": "AGRIBALYSE 3.2",
+      "publisher": "ADEME / INRAE",
+      "version": "3.2",
+      "format": "olca-jsonld",
+      "access": "login",
+      "landingUrl": "https://doc.agribalyse.fr/documentation-en/",
+      "files": [],
+      "licence": {
+        "name": "Etalab Open Licence 2.0 plus the ecoinvent licence for background data",
+        "url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+        "summary": "Free reuse, including commercial, with attribution to the producer. The ecoinvent-based background processes need a valid ecoinvent licence.",
+        "requiresAcceptance": true,
+        "notes": "The Etalab name is inferred from data.gouv.fr pages that reference ETALAB terms; confirm on doc.agribalyse.fr."
+      },
+      "notes": "The openLCA version is offered on openLCA Nexus (account needed). Summary tables are on data.gouv.fr (https://www.data.gouv.fr/datasets/agribalyse-synthese). openLCA recommends EF 3.1 with it. The Nexus URL could not be verified without the web app."
+    },
+    {
+      "id": "elcd-3.2",
+      "name": "ELCD 3.2 (European Reference Life Cycle Database)",
+      "publisher": "European Commission JRC",
+      "version": "3.2",
+      "format": "ilcd",
+      "access": "login",
+      "landingUrl": "https://nexus.openlca.org/",
+      "files": [],
+      "licence": {
+        "name": "ELCD free-of-charge terms (as shown on Nexus)",
+        "url": "https://eplca.jrc.ec.europa.eu/ELCD3/",
+        "summary": "The data is free of charge to use. Read the terms shown on the download page; they ask for attribution and exclude liability.",
+        "requiresAcceptance": true,
+        "notes": "Exact licence text not retrievable; verify on the Nexus page."
+      },
+      "notes": "Free on openLCA Nexus after registering (search for \"ELCD\"). The original ILCD zip also existed on the JRC ELCD site (https://eplca.jrc.ec.europa.eu/ELCD3/), now legacy. Nexus is script-driven; the exact database URL could not be verified."
+    },
+    {
+      "id": "ef-3.1",
+      "name": "EF reference package 3.1",
+      "publisher": "European Commission JRC",
+      "version": "3.1",
+      "format": "ilcd",
+      "access": "manual",
+      "landingUrl": "https://eplca.jrc.ec.europa.eu/LCDN/contactListEF.xhtml",
+      "files": [],
+      "licence": {
+        "name": "EF reference package terms of use (EU Login)",
+        "url": "https://eplca.jrc.ec.europa.eu/EnvironmentalFootprint.html",
+        "summary": "Free to download after signing in with EU Login; reuse is allowed under the European Commission reuse policy with attribution. Read the terms on the download page.",
+        "requiresAcceptance": true,
+        "notes": "Licence wording not verified; the package carries its own licensing information."
+      },
+      "notes": "The download sits behind EU Login on the EPLCA / Knowledge4Policy pages. The package is the ILCD-structured EF 3.1 reference files (last updated July 2022). The zip link could not be verified. For this project the package is not obtainable: it needs an additional paid licence (user report, 2026-10-13). EF 3.1 comes from the openLCA LCIA methods pack (EF 3.1 Method, adapted) and the EcoProfiles ILCD EF v3.1 data sets."
+    },
+    {
+      "id": "openlca-lcia-methods",
+      "name": "openLCA LCIA methods",
+      "publisher": "GreenDelta",
+      "version": "2.8.2",
+      "format": "olca-jsonld",
+      "access": "login",
+      "landingUrl": "https://nexus.openlca.org/database/openLCA%20LCIA%20methods",
+      "files": [],
+      "licence": {
+        "name": "Free on openLCA Nexus (per-method licences apply)",
+        "url": "https://www.openlca.org/lcia-methods/",
+        "summary": "The method pack is free to download from Nexus. Each included method keeps the licence of its publisher, so check the method list before redistributing.",
+        "requiresAcceptance": true
+      },
+      "notes": "Version 2.8.2 was announced in July 2026 (EF 3.1 and ReCiPe updates). The landing URL is the older documented Nexus path; Nexus is script-rendered, so confirm it after registering."
+    },
+    {
+      "id": "exiobase-3",
+      "name": "EXIOBASE 3 (IOT 2019, product-by-product)",
+      "publisher": "EXIOBASE consortium",
+      "version": "3.8.2",
+      "format": "other",
+      "access": "direct",
+      "landingUrl": "https://zenodo.org/records/5589597",
+      "files": [
+        {
+          "name": "IOT_2019_pxp.zip",
+          "url": "https://zenodo.org/records/5589597/files/IOT_2019_pxp.zip?download=1",
+          "size": 721901074
+        }
+      ],
+      "licence": {
+        "name": "CC BY-SA 4.0 (v3.8.2); v3.9 and later use a non-commercial derivative",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "summary": "Free to reuse, including commercially, if you credit the compilers and share derived work under the same licence. Newer EXIOBASE versions (3.9+, Zenodo record 18937492) are not under this licence and exclude commercial use.",
+        "requiresAcceptance": true
+      },
+      "notes": "Large (about 722 MB), one year only; other years are in the same Zenodo record. Zenodo publishes MD5, not SHA-256, so no checksum is set."
+    },
+    {
+      "id": "fedefl-flowlist",
+      "name": "Federal LCA Commons Elementary Flow List (source tables)",
+      "publisher": "US EPA / Federal LCA Commons",
+      "version": "master (package v1.3.1)",
+      "format": "fedefl-csv",
+      "access": "direct",
+      "landingUrl": "https://github.com/FLCAC-admin/fedelemflowlist",
+      "files": [
+        {
+          "name": "Contexts.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/Contexts.csv",
+          "size": 6816
+        },
+        {
+          "name": "ChemicalsFlowables.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/ChemicalsFlowables.csv",
+          "size": 1330287
+        },
+        {
+          "name": "ChemicalsFlowablePrimaryContexts.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/ChemicalsFlowablePrimaryContexts.csv",
+          "size": 558836
+        },
+        {
+          "name": "ChemicalsFlowableAltUnits.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/ChemicalsFlowableAltUnits.csv",
+          "size": 7547
+        },
+        {
+          "name": "BiologicalFlowables.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/BiologicalFlowables.csv",
+          "size": 12627
+        },
+        {
+          "name": "BiologicalFlowablePrimaryContexts.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/BiologicalFlowablePrimaryContexts.csv",
+          "size": 10301
+        },
+        {
+          "name": "BiologicalFlowableAltUnits.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/BiologicalFlowableAltUnits.csv",
+          "size": 621
+        },
+        {
+          "name": "EnergyFlowables.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/EnergyFlowables.csv",
+          "size": 400
+        },
+        {
+          "name": "EnergyFlowablePrimaryContexts.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/EnergyFlowablePrimaryContexts.csv",
+          "size": 315
+        },
+        {
+          "name": "GeologicalFlowables.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/GeologicalFlowables.csv",
+          "size": 31372
+        },
+        {
+          "name": "GeologicalFlowablePrimaryContexts.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/GeologicalFlowablePrimaryContexts.csv",
+          "size": 13669
+        },
+        {
+          "name": "GeologicalFlowableAltUnits.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/GeologicalFlowableAltUnits.csv",
+          "size": 2803
+        },
+        {
+          "name": "GroupsFlowables.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/GroupsFlowables.csv",
+          "size": 43704
+        },
+        {
+          "name": "GroupsFlowablePrimaryContexts.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/GroupsFlowablePrimaryContexts.csv",
+          "size": 30212
+        },
+        {
+          "name": "GroupsFlowableAltUnits.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/GroupsFlowableAltUnits.csv",
+          "size": 235
+        },
+        {
+          "name": "LandFlowables.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/LandFlowables.csv",
+          "size": 96
+        },
+        {
+          "name": "LandFlowablePrimaryContexts.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/LandFlowablePrimaryContexts.csv",
+          "size": 93
+        },
+        {
+          "name": "OtherFlowables.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/OtherFlowables.csv",
+          "size": 237
+        },
+        {
+          "name": "OtherFlowablePrimaryContexts.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/OtherFlowablePrimaryContexts.csv",
+          "size": 307
+        },
+        {
+          "name": "WaterFlowables.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/WaterFlowables.csv",
+          "size": 636
+        },
+        {
+          "name": "WaterFlowablePrimaryContexts.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/WaterFlowablePrimaryContexts.csv",
+          "size": 606
+        },
+        {
+          "name": "WaterFlowableAltUnits.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/WaterFlowableAltUnits.csv",
+          "size": 326
+        },
+        {
+          "name": "SecondaryContextMembership.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/SecondaryContextMembership.csv",
+          "size": 6103
+        },
+        {
+          "name": "FlowExclusions.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/input/FlowExclusions.csv",
+          "size": 4868
+        }
+      ],
+      "licence": {
+        "name": "MIT License",
+        "url": "https://github.com/FLCAC-admin/fedelemflowlist/blob/master/LICENSE",
+        "summary": "Free to use, copy, modify and redistribute, including commercially, as long as the copyright notice and licence text are kept. No warranty.",
+        "requiresAcceptance": true
+      },
+      "notes": "The repository ships no prebuilt flow-list file; the Python package builds the list from these input tables (flowables, primary contexts, alternate units, contexts). Default branch is master."
+    },
+    {
+      "id": "fedefl-mappings",
+      "name": "FEDEFL flow mapping files",
+      "publisher": "US EPA / Federal LCA Commons",
+      "version": "master (package v1.3.1)",
+      "format": "fedefl-csv",
+      "access": "direct",
+      "landingUrl": "https://github.com/FLCAC-admin/fedelemflowlist/tree/master/fedelemflowlist/flowmapping",
+      "files": [
+        {
+          "name": "USLCIv2019Q4.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/flowmapping/USLCIv2019Q4.csv",
+          "size": 919192
+        },
+        {
+          "name": "openLCA.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/flowmapping/openLCA.csv",
+          "size": 13979898
+        },
+        {
+          "name": "TRACI2.1.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/flowmapping/TRACI2.1.csv",
+          "size": 28915799
+        },
+        {
+          "name": "ReCiPe2016.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/flowmapping/ReCiPe2016.csv",
+          "size": 31272976
+        },
+        {
+          "name": "ImpactWorld+.csv",
+          "url": "https://raw.githubusercontent.com/FLCAC-admin/fedelemflowlist/master/fedelemflowlist/flowmapping/ImpactWorld%2B.csv",
+          "size": 31917140
+        }
+      ],
+      "licence": {
+        "name": "MIT License",
+        "url": "https://github.com/FLCAC-admin/fedelemflowlist/blob/master/LICENSE",
+        "summary": "Free to use, copy, modify and redistribute, including commercially, as long as the copyright notice and licence text are kept. No warranty.",
+        "requiresAcceptance": true
+      },
+      "notes": "About 107 MB in total. More mappings (TRACI2.2, eLCI, GREET, ...) exist in the same folder."
+    }
+  ]
+}

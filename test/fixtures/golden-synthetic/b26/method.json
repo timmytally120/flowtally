@@ -1,0 +1,28 @@
+{
+  "description": "The made-up method B26-M: one impact category that counts Carbon dioxide, fossil as 1.",
+  "method": {
+    "name": "B26-M",
+    "useDamage": false,
+    "useNormalization": false,
+    "useWeighting": false,
+    "useAddition": false,
+    "weightingUnit": "Pt",
+    "impactCategories": [
+      {
+        "name": "B26-GW",
+        "unit": "kg CO2 eq",
+        "factors": [
+          {
+            "compartment": "air",
+            "subCompartment": "(unspecified)",
+            "substance": "Carbon dioxide, fossil",
+            "value": 1,
+            "unit": "kg"
+          }
+        ]
+      }
+    ],
+    "damageCategories": [],
+    "nwSets": []
+  }
+}

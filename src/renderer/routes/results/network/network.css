@@ -1,0 +1,212 @@
+.net-view {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.net-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.net-control {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.net-control .input-number {
+  width: 84px;
+}
+
+.net-busy {
+  opacity: 0.6;
+}
+
+.net-hidden {
+  margin: 0;
+}
+
+/* Tree */
+.net-tree {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  overflow-x: auto;
+}
+
+.net-tree-row {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) 130px 160px 210px;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 8px;
+  border-bottom: 1px solid var(--color-border);
+  min-width: 720px;
+}
+
+.net-tree-row:last-child {
+  border-bottom: 0;
+}
+
+.net-tree-row:hover {
+  background: var(--color-row-hover);
+}
+
+.net-tree-row:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: -2px;
+  background: var(--color-row-selected);
+}
+
+.net-tree-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.net-product {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.net-twisty {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-muted);
+  cursor: pointer;
+  line-height: 1;
+}
+
+.net-loop {
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+}
+
+.net-num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.net-share {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.net-bar-track {
+  flex: 1;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--color-surface-2);
+  overflow: hidden;
+}
+
+.net-bar {
+  display: block;
+  height: 100%;
+  background: var(--chart-1);
+  border-radius: 4px;
+}
+
+.net-bar-neg {
+  background: repeating-linear-gradient(
+    45deg,
+    var(--chart-3),
+    var(--chart-3) 3px,
+    var(--color-surface-2) 3px,
+    var(--color-surface-2) 6px
+  );
+}
+
+.net-pct {
+  width: 72px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* Network */
+.net-scroll {
+  overflow: auto;
+  max-height: 70vh;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+}
+
+.net-svg {
+  display: block;
+}
+
+.net-edge {
+  fill: none;
+  stroke: var(--color-muted);
+  stroke-opacity: 0.55;
+}
+
+.net-edge-neg {
+  stroke: var(--chart-3);
+  stroke-opacity: 0.9;
+  stroke-dasharray: 6 4;
+}
+
+.net-node {
+  cursor: default;
+}
+
+.net-node:focus {
+  outline: none;
+}
+
+.net-node-box {
+  fill: var(--color-surface);
+  stroke: var(--color-border);
+  stroke-width: 1;
+}
+
+.net-node-root .net-node-box {
+  stroke: var(--chart-1);
+  stroke-width: 2;
+}
+
+/* Would be hidden, but links a shown process to the rest. */
+.net-node-connector .net-node-box {
+  stroke: var(--color-muted);
+  stroke-dasharray: 5 3;
+}
+
+.net-node:focus-visible .net-node-box {
+  stroke: var(--color-focus);
+  stroke-width: 3;
+}
+
+.net-node-name {
+  fill: var(--color-text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.net-node-value {
+  fill: var(--color-muted);
+  font-size: 11px;
+}
+
+.net-node-track {
+  fill: var(--color-surface-2);
+}
+
+.net-node-bar {
+  fill: var(--chart-1);
+}
+
+.net-node-bar-neg {
+  fill: var(--chart-3);
+}

@@ -1,0 +1,25 @@
+# Dependencies and build output
+node_modules/
+out/
+dist/
+.vite/
+coverage/
+test-results/
+playwright-report/
+
+# Workbooks and local databases, except the blank import templates the app ships
+*.xlsx
+!resources/templates/*.xlsx
+*.db
+*.db-wal
+*.db-shm
+/data/
+
+# Local env and secrets
+.env
+.env.*
+*.local.json
+
+# OS / editor
+Thumbs.db
+.DS_Store

@@ -1,0 +1,79 @@
+/* Assistant screen (prefix asst-). The tabs reuse the global .tabs/.tab styles. */
+.asst-screen {
+  max-width: 900px;
+}
+
+.asst-query {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.asst-run {
+  margin-bottom: 8px;
+}
+
+.asst-answer {
+  padding: 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.asst-answer-text p {
+  margin: 0 0 8px;
+}
+
+.asst-answer-text ul {
+  margin: 0 0 8px;
+  padding-left: 20px;
+}
+
+.asst-usage {
+  margin: 4px 0 8px;
+  font-size: 12px;
+}
+
+.asst-hits,
+.asst-proposals,
+.asst-activity {
+  list-style: none;
+  margin: 8px 0;
+  padding: 0;
+}
+
+.asst-hits li {
+  margin-bottom: 4px;
+}
+
+.asst-proposal,
+.asst-activity-item {
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+}
+
+.asst-proposal-head,
+.asst-activity-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.asst-rationale,
+.asst-activity-prompt {
+  margin: 4px 0;
+  overflow-wrap: anywhere;
+}
+
+.asst-decision {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.asst-proposal-actions {
+  margin: 4px 0 0;
+}

@@ -1,0 +1,56 @@
+/* Libraries screen (prefix lib-). */
+.lib-screen {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+}
+
+.lib-screen h1,
+.lib-screen h2 {
+  margin: 0;
+}
+
+.lib-screen h2 {
+  font-size: 14px;
+}
+
+.lib-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.lib-rename {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lib-templates {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lib-templates-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.lib-new {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.lib-new .new-project {
+  flex: 0 1 480px;
+}
+
+.lib-new > .muted {
+  align-self: center;
+}

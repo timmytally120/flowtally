@@ -1,0 +1,318 @@
+{
+  "description": "Made-up product stages: life cycles, assemblies and a waste scenario, with two lines from the same provider.",
+  "units": [
+    {
+      "name": "kg",
+      "factor": 1,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "g",
+      "factor": 0.001,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "MJ",
+      "factor": 1,
+      "referenceUnit": "MJ",
+      "quantity": "Energy",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "kWh",
+      "factor": 3.6,
+      "referenceUnit": "MJ",
+      "quantity": "Energy",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "p",
+      "factor": 1,
+      "referenceUnit": "p",
+      "quantity": "Amount",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    }
+  ],
+  "libraries": [
+    {
+      "name": "EXAMPLE",
+      "parameters": [],
+      "processes": [
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "XP Material",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "XP Material",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "Aluminium",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 1,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Energy",
+          "name": "XP Electricity",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "XP Electricity",
+              "amount": 1,
+              "unit": "kWh",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example energy"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Sulfur dioxide",
+              "subCompartment": "(unspecified)",
+              "amount": 0.01,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Waste treatment",
+          "name": "XP Landfill",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [],
+          "wasteOutput": {
+            "kind": "treatment",
+            "name": "XP Landfill",
+            "amount": 1,
+            "unit": "kg",
+            "wasteType": "All waste types",
+            "category": "example waste treatment"
+          },
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Methane, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 0.1,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Waste treatment",
+          "name": "XP Incineration",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [],
+          "wasteOutput": {
+            "kind": "treatment",
+            "name": "XP Incineration",
+            "amount": 1,
+            "unit": "kg",
+            "wasteType": "All waste types",
+            "category": "example waste treatment"
+          },
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Dinitrogen monoxide",
+              "subCompartment": "(unspecified)",
+              "amount": 0.01,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Waste scenario",
+          "name": "B10-WS",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "parameters": [],
+          "products": [],
+          "wasteOutput": {
+            "kind": "scenario",
+            "name": "B10 waste",
+            "amount": 1,
+            "unit": "kg",
+            "wasteType": "All waste types",
+            "category": "example waste scenario"
+          },
+          "technosphere": [],
+          "elementary": [],
+          "wasteFractions": [
+            { "section": "remainingWaste", "destination": "XP Landfill", "percentage": 100 }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Waste scenario",
+          "name": "B11-WS",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "parameters": [],
+          "products": [],
+          "wasteOutput": {
+            "kind": "scenario",
+            "name": "B11 waste",
+            "amount": 1,
+            "unit": "kg",
+            "wasteType": "All waste types",
+            "category": "example waste scenario"
+          },
+          "technosphere": [],
+          "elementary": [],
+          "wasteFractions": [
+            { "section": "remainingWaste", "destination": "XP Landfill", "percentage": 50 },
+            { "section": "remainingWaste", "destination": "XP Incineration", "percentage": 50 }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "B11-P",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B11-P",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [
+            { "section": "materialsFuels", "name": "XP Material", "amount": 1, "unit": "kg" },
+            { "section": "materialsFuels", "name": "XP Material", "amount": 2, "unit": "kg" }
+          ],
+          "elementary": []
+        }
+      ],
+      "stages": [
+        {
+          "stageType": "assembly",
+          "unverified": false,
+          "parameters": [],
+          "products": [
+            { "name": "B10-A", "amount": 1, "unit": "p", "category": "example assembly" }
+          ],
+          "lines": [
+            { "section": "materialsAssemblies", "name": "XP Material", "amount": 1, "unit": "kg" }
+          ]
+        },
+        {
+          "stageType": "life cycle",
+          "unverified": true,
+          "parameters": [],
+          "products": [
+            { "name": "B10-LC", "amount": 1, "unit": "p", "category": "example life cycle" }
+          ],
+          "lines": [
+            { "section": "assembly", "name": "B10-A", "amount": 1, "unit": "p" },
+            { "section": "wasteOrDisposalScenario", "name": "B10 waste", "amount": 1, "unit": "" }
+          ]
+        },
+        {
+          "stageType": "assembly",
+          "unverified": false,
+          "parameters": [],
+          "products": [
+            { "name": "B11-A", "amount": 1, "unit": "p", "category": "example assembly" }
+          ],
+          "lines": [
+            { "section": "materialsAssemblies", "name": "XP Material", "amount": 1, "unit": "kg" },
+            { "section": "processes", "name": "XP Electricity", "amount": 1, "unit": "kWh" }
+          ]
+        },
+        {
+          "stageType": "assembly",
+          "unverified": false,
+          "parameters": [],
+          "products": [
+            { "name": "B11-A2", "amount": 1, "unit": "p", "category": "example assembly" }
+          ],
+          "lines": [
+            { "section": "processes", "name": "XP Electricity", "amount": 1, "unit": "kWh" },
+            { "section": "materialsAssemblies", "name": "XP Material", "amount": 1, "unit": "kg" },
+            { "section": "materialsAssemblies", "name": "XP Material", "amount": 2, "unit": "kg" }
+          ]
+        },
+        {
+          "stageType": "life cycle",
+          "unverified": true,
+          "parameters": [],
+          "products": [
+            { "name": "B11-LC", "amount": 1, "unit": "p", "category": "example life cycle" }
+          ],
+          "lines": [
+            { "section": "wasteOrDisposalScenario", "name": "B11 waste", "amount": 1, "unit": "" },
+            { "section": "processes", "name": "XP Electricity", "amount": 2, "unit": "kWh" },
+            { "section": "assembly", "name": "B11-A", "amount": 1, "unit": "p" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "description": "Made-up processes for the Network tab. B26-R uses 1 kg each of B26-A, B26-B and B26-C; each of those uses 1 kWh B26-E, which emits 1 kg Carbon dioxide, fossil per kWh. So at a 34 % or 50 % cut-off B26-E (100 %) stays while the processes linking it to B26-R (33.3 % each) fall below. B26-U and B26-V form a converging loop (gain 0.1).",
+  "units": [
+    {
+      "name": "kg",
+      "factor": 1,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "g",
+      "factor": 0.001,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "MJ",
+      "factor": 1,
+      "referenceUnit": "MJ",
+      "quantity": "Energy",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "kWh",
+      "factor": 3.6,
+      "referenceUnit": "MJ",
+      "quantity": "Energy",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    }
+  ],
+  "libraries": [
+    {
+      "name": "EXAMPLE",
+      "parameters": [],
+      "processes": [
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "B26-R",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B26-R",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [
+            {
+              "section": "materialsFuels",
+              "name": "B26-A",
+              "amount": 1,
+              "unit": "kg"
+            },
+            {
+              "section": "materialsFuels",
+              "name": "B26-B",
+              "amount": 1,
+              "unit": "kg"
+            },
+            {
+              "section": "materialsFuels",
+              "name": "B26-C",
+              "amount": 1,
+              "unit": "kg"
+            }
+          ],
+          "elementary": []
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "B26-A",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B26-A",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [
+            {
+              "section": "electricityHeat",
+              "name": "B26-E",
+              "amount": 1,
+              "unit": "kWh"
+            }
+          ],
+          "elementary": []
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "B26-B",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B26-B",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [
+            {
+              "section": "electricityHeat",
+              "name": "B26-E",
+              "amount": 1,
+              "unit": "kWh"
+            }
+          ],
+          "elementary": []
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "B26-C",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B26-C",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [
+            {
+              "section": "electricityHeat",
+              "name": "B26-E",
+              "amount": 1,
+              "unit": "kWh"
+            }
+          ],
+          "elementary": []
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Energy",
+          "name": "B26-E",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B26-E",
+              "amount": 1,
+              "unit": "kWh",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example energy"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 1,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "B26-U",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B26-U",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [
+            {
+              "section": "materialsFuels",
+              "name": "B26-V",
+              "amount": 0.5,
+              "unit": "kg"
+            }
+          ],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 1,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "B26-V",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B26-V",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [
+            {
+              "section": "materialsFuels",
+              "name": "B26-U",
+              "amount": 0.2,
+              "unit": "kg"
+            }
+          ],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 2,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "stages": []
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+.res-view {
+  min-width: 0;
+}
+
+.res-runs {
+  max-width: 960px;
+}
+
+.res-actions {
+  display: inline-flex;
+  gap: 8px;
+}
+
+/* One compact row under the title: calculation details and diagnostics, both collapsible. */
+.res-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 4px 24px;
+  margin: -4px 0 10px;
+  font-size: 13px;
+}
+
+.res-details {
+  min-width: 0;
+  flex: 0 1 auto;
+}
+
+.res-details summary {
+  cursor: pointer;
+  color: var(--color-muted);
+}
+
+.res-details[open] {
+  flex-basis: 100%;
+}
+
+.res-header {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 8px 16px;
+  margin: 8px 0 4px;
+  font-size: 14px;
+}
+
+.res-header-item dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.res-header-item dt {
+  margin: 0;
+}
+
+.res-score {
+  margin-bottom: 12px;
+}
+
+.res-score-value {
+  font-size: 18px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Analyze: the single score sits in the title row. */
+.res-score-inline {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-left: 16px;
+}
+
+.res-score-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.res-score-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.res-score-list .res-score-value {
+  font-size: 15px;
+}
+
+.res-score-name {
+  color: var(--color-muted);
+}
+
+.res-diag {
+  min-width: 0;
+  font-size: 13px;
+}
+
+.res-diag[open] {
+  flex-basis: 100%;
+  margin-bottom: 12px;
+}
+
+.res-diag summary {
+  cursor: pointer;
+}
+
+.res-diag-badge {
+  margin-left: 6px;
+}
+
+.res-diag-list {
+  margin: 6px 0 0;
+  padding-left: 20px;
+  max-height: 200px;
+  overflow: auto;
+}
+
+.res-diag-error {
+  color: var(--color-error);
+}
+
+.res-diag-warning {
+  color: var(--color-warning);
+}
+
+.res-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.res-count {
+  margin-left: auto;
+}
+
+.res-tab {
+  min-width: 0;
+}
+
+.res-note {
+  margin: 0 0 8px;
+  max-width: 80ch;
+}
+
+/* Virtualised table */
+.res-grid {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-variant-numeric: tabular-nums;
+  overflow: hidden;
+}
+
+.res-grid-head {
+  display: grid;
+  align-items: end;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.res-grid-th {
+  padding: 4px 8px;
+  border: 0;
+  background: none;
+  color: var(--color-muted);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  min-width: 0;
+}
+
+.res-grid-th.res-num {
+  justify-content: flex-end;
+  text-align: right;
+}
+
+/* Long names wrap to two lines; the tooltip has the full name. */
+.res-grid-th-label {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.res-grid-th:hover {
+  color: var(--color-text);
+}
+
+.res-num {
+  text-align: right;
+}
+
+.res-grid-body {
+  height: 55vh;
+  min-height: 240px;
+  overflow: auto;
+  position: relative;
+}
+
+.res-table-short .res-grid-body {
+  height: auto;
+  max-height: 260px;
+  min-height: 0;
+}
+
+.res-grid-inner {
+  position: relative;
+}
+
+.res-grid-row {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 26px;
+  display: grid;
+  align-items: center;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.res-grid-row:hover {
+  background: var(--color-row-hover);
+}
+
+.res-grid-cell {
+  padding: 0 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.res-table-box {
+  margin-top: 12px;
+}
+
+/* Long ecoinvent column names would push the contribution toolbar wide. */
+.res-column-select {
+  max-width: 26ch;
+}
+
+.res-cutoff {
+  width: 7ch;
+}
+
+/* A short list of names on the Checks tab. */
+.res-list {
+  max-height: 240px;
+  overflow: auto;
+  margin-bottom: 16px;
+}

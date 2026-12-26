@@ -1,0 +1,62 @@
+{
+  "description": "The made-up method B22-M: one impact category with different factors per air sub-compartment for Carbon dioxide, fossil, one damage category and one normalisation-weighting set, all with round factors.",
+  "method": {
+    "name": "B22-M",
+    "useDamage": true,
+    "useNormalization": true,
+    "useWeighting": true,
+    "useAddition": true,
+    "weightingUnit": "Pt",
+    "impactCategories": [
+      {
+        "name": "B22-GW",
+        "unit": "kg CO2 eq",
+        "factors": [
+          {
+            "compartment": "air",
+            "subCompartment": "high. pop.",
+            "substance": "Carbon dioxide, fossil",
+            "value": 10,
+            "unit": "kg"
+          },
+          {
+            "compartment": "air",
+            "subCompartment": "low. pop.",
+            "substance": "Carbon dioxide, fossil",
+            "value": 1,
+            "unit": "kg"
+          },
+          {
+            "compartment": "air",
+            "subCompartment": "(unspecified)",
+            "substance": "Carbon dioxide, fossil",
+            "value": 5,
+            "unit": "kg"
+          },
+          {
+            "compartment": "air",
+            "subCompartment": "(unspecified)",
+            "substance": "Methane, fossil",
+            "value": 28,
+            "unit": "kg"
+          }
+        ]
+      }
+    ],
+    "damageCategories": [
+      {
+        "name": "B22-D",
+        "unit": "B22 dmg",
+        "factors": [{ "impactCategory": "B22-GW", "factor": 2 }]
+      }
+    ],
+    "nwSets": [
+      {
+        "name": "B22-NW",
+        "level": "damage",
+        "normalization": [{ "category": "B22-D", "value": 0.5 }],
+        "weighting": [{ "category": "B22-D", "value": 10 }]
+      }
+    ]
+  }
+}

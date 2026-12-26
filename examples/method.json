@@ -1,0 +1,33 @@
+{
+  "name": "Example method",
+  "weightingUnit": "Pt",
+  "impactCategories": [
+    {
+      "name": "Climate change",
+      "unit": "kg CO2 eq",
+      "factors": [
+        { "compartment": "air", "substance": "Carbon dioxide, fossil", "value": 1, "unit": "kg" },
+        { "compartment": "air", "substance": "Methane, fossil", "value": 28, "unit": "kg" }
+      ]
+    },
+    {
+      "name": "Acidification",
+      "unit": "kg SO2 eq",
+      "factors": [{ "compartment": "air", "substance": "Sulfur dioxide", "value": 1, "unit": "kg" }]
+    }
+  ],
+  "nwSets": [
+    {
+      "name": "Example weights",
+      "level": "impact",
+      "normalization": [
+        { "category": "Climate change", "value": 0.1 },
+        { "category": "Acidification", "value": 10 }
+      ],
+      "weighting": [
+        { "category": "Climate change", "value": 60 },
+        { "category": "Acidification", "value": 40 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "description": "A made-up assembly B28 AS of 2 kg B28 plate and 5 p B28 chip, and its life cycle B28 LC with waste scenario B28 waste (100 % to B28 fill). Each process emits its own substance.",
+  "units": [
+    {
+      "name": "kg",
+      "factor": 1,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "g",
+      "factor": 0.001,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "p",
+      "factor": 1,
+      "referenceUnit": "p",
+      "quantity": "Amount",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    }
+  ],
+  "libraries": [
+    {
+      "name": "EXAMPLE",
+      "parameters": [],
+      "processes": [
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B28 plate",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 1,
+              "unit": "kg"
+            }
+          ],
+          "name": "B28 plate"
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B28 chip",
+              "amount": 1,
+              "unit": "p",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Methane, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 3,
+              "unit": "kg"
+            }
+          ],
+          "name": "B28 chip"
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Waste treatment",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Sulfur dioxide",
+              "subCompartment": "(unspecified)",
+              "amount": 7,
+              "unit": "kg"
+            }
+          ],
+          "name": "B28 fill",
+          "wasteOutput": {
+            "kind": "treatment",
+            "name": "B28 fill",
+            "amount": 1,
+            "unit": "kg",
+            "wasteType": "All waste types",
+            "category": "example waste treatment"
+          }
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Waste scenario",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [
+            {
+              "section": "remainingWaste",
+              "destination": "B28 fill",
+              "percentage": 100
+            }
+          ],
+          "parameters": [],
+          "products": [],
+          "technosphere": [],
+          "elementary": [],
+          "name": "B28 WS",
+          "wasteOutput": {
+            "kind": "scenario",
+            "name": "B28 waste",
+            "amount": 1,
+            "unit": "kg",
+            "wasteType": "All waste types",
+            "category": "example waste scenario"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "stageType": "assembly",
+          "unverified": false,
+          "parameters": [],
+          "products": [
+            {
+              "name": "B28 AS",
+              "amount": 1,
+              "unit": "p",
+              "category": "example assembly"
+            }
+          ],
+          "lines": [
+            {
+              "section": "materialsAssemblies",
+              "name": "B28 plate",
+              "amount": 2,
+              "unit": "kg"
+            },
+            {
+              "section": "materialsAssemblies",
+              "name": "B28 chip",
+              "amount": 5,
+              "unit": "p"
+            }
+          ]
+        },
+        {
+          "stageType": "life cycle",
+          "unverified": false,
+          "parameters": [],
+          "products": [
+            {
+              "name": "B28 LC",
+              "amount": 1,
+              "unit": "p",
+              "category": "example life cycle"
+            }
+          ],
+          "lines": [
+            {
+              "section": "assembly",
+              "name": "B28 AS",
+              "amount": 1,
+              "unit": "p"
+            },
+            {
+              "section": "wasteOrDisposalScenario",
+              "name": "B28 waste",
+              "amount": 1,
+              "unit": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

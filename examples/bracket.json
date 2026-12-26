@@ -1,0 +1,68 @@
+{
+  "description": "A made-up steel bracket: steel and electricity, with round numbers that can be checked by hand.",
+  "units": [
+    { "name": "kg", "factor": 1, "referenceUnit": "kg", "quantity": "Mass" },
+    { "name": "g", "factor": 0.001, "referenceUnit": "kg", "quantity": "Mass" },
+    { "name": "MJ", "factor": 1, "referenceUnit": "MJ", "quantity": "Energy" },
+    { "name": "kWh", "factor": 3.6, "referenceUnit": "MJ", "quantity": "Energy" },
+    { "name": "p", "factor": 1, "referenceUnit": "p", "quantity": "Amount" }
+  ],
+  "libraries": [
+    {
+      "name": "Example",
+      "parameters": [{ "name": "steel_mass", "value": 0.5 }],
+      "processes": [
+        {
+          "name": "Electricity",
+          "categoryType": "Energy",
+          "products": [{ "name": "Electricity", "amount": 1, "unit": "kWh" }],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "amount": 0.4,
+              "unit": "kg"
+            },
+            {
+              "section": "emissionsToAir",
+              "substance": "Sulfur dioxide",
+              "amount": 1,
+              "unit": "g"
+            }
+          ]
+        },
+        {
+          "name": "Steel",
+          "products": [{ "name": "Steel", "amount": 1, "unit": "kg" }],
+          "technosphere": [
+            { "section": "electricityHeat", "name": "Electricity", "amount": 2, "unit": "kWh" }
+          ],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "amount": 1.5,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "name": "Bracket",
+          "products": [{ "name": "Bracket", "amount": 1, "unit": "p" }],
+          "technosphere": [
+            { "section": "materialsFuels", "name": "Steel", "amount": "steel_mass", "unit": "kg" },
+            { "section": "electricityHeat", "name": "Electricity", "amount": 1, "unit": "kWh" }
+          ],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Methane, fossil",
+              "amount": 10,
+              "unit": "g"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "description": "A made-up life cycle whose own input parameter `dist` (450) has the same name as a project parameter (100). Its assembly uses `dist` too but has no parameter of its own.",
+  "units": [
+    {
+      "name": "kg",
+      "factor": 1,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "g",
+      "factor": 0.001,
+      "referenceUnit": "kg",
+      "quantity": "Mass",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "tkm",
+      "factor": 1,
+      "referenceUnit": "tkm",
+      "quantity": "Transport",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    },
+    {
+      "name": "p",
+      "factor": 1,
+      "referenceUnit": "p",
+      "quantity": "Amount",
+      "metric": true,
+      "calculate": true,
+      "edit": false
+    }
+  ],
+  "libraries": [
+    {
+      "name": "EXAMPLE",
+      "parameters": [
+        {
+          "kind": "input",
+          "scope": "project",
+          "name": "dist",
+          "value": 100,
+          "hidden": false
+        }
+      ],
+      "processes": [
+        {
+          "kind": "unit",
+          "categoryType": "Material",
+          "name": "B23 material",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B23 material",
+              "amount": 1,
+              "unit": "kg",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example material"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Carbon dioxide, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 1,
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "kind": "unit",
+          "categoryType": "Transport",
+          "name": "B23 transport",
+          "infrastructure": false,
+          "metadata": {},
+          "externalDocuments": [],
+          "literatureReferences": [],
+          "wasteFractions": [],
+          "parameters": [],
+          "products": [
+            {
+              "name": "B23 transport",
+              "amount": 1,
+              "unit": "tkm",
+              "allocation": 100,
+              "wasteType": "not defined",
+              "category": "example transport"
+            }
+          ],
+          "technosphere": [],
+          "elementary": [
+            {
+              "section": "emissionsToAir",
+              "substance": "Methane, fossil",
+              "subCompartment": "(unspecified)",
+              "amount": 0.001,
+              "unit": "kg"
+            }
+          ]
+        }
+      ],
+      "stages": [
+        {
+          "stageType": "assembly",
+          "unverified": false,
+          "parameters": [],
+          "products": [
+            {
+              "name": "B23 AS",
+              "amount": 1,
+              "unit": "p",
+              "category": "example assembly"
+            }
+          ],
+          "lines": [
+            {
+              "section": "materialsAssemblies",
+              "name": "B23 material",
+              "amount": "dist/1000",
+              "unit": "kg"
+            }
+          ]
+        },
+        {
+          "stageType": "life cycle",
+          "unverified": false,
+          "parameters": [
+            {
+              "kind": "input",
+              "scope": "process",
+              "name": "dist",
+              "value": 450,
+              "hidden": false
+            }
+          ],
+          "products": [
+            {
+              "name": "B23 LC",
+              "amount": 1,
+              "unit": "p",
+              "category": "example life cycle"
+            }
+          ],
+          "lines": [
+            {
+              "section": "assembly",
+              "name": "B23 AS",
+              "amount": 1,
+              "unit": "p"
+            },
+            {
+              "section": "processes",
+              "name": "B23 transport",
+              "amount": "dist",
+              "unit": "tkm"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

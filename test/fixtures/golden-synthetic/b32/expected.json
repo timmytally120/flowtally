@@ -1,0 +1,104 @@
+{
+  "description": "Reference inventories of model.json from an independent LCA program, all switches off. Columns in the order of the sections; two columns may share a name.",
+  "cases": [
+    {
+      "experiment": "B32-Regional",
+      "product": "B32 LC",
+      "amount": 1,
+      "unit": "p",
+      "columns": ["Total", "B32 AS", "B32 lorry"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [1, 0, 1]
+        },
+        {
+          "substance": "Dinitrogen monoxide",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [3, 3, 0]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [0, 0, 0]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [0, 0, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B32-Local",
+      "product": "B32 LC",
+      "amount": 1,
+      "unit": "p",
+      "columns": ["Total", "B32 AS", "B32 van"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [0, 0, 0]
+        },
+        {
+          "substance": "Dinitrogen monoxide",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [3, 3, 0]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [200, 0, 200]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [0, 0, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B32-Abroad",
+      "product": "B32 LC",
+      "amount": 1,
+      "unit": "p",
+      "columns": ["Total", "B32 AS", "B32 ship"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [0, 0, 0]
+        },
+        {
+          "substance": "Dinitrogen monoxide",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [4, 4, 0]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [0, 0, 0]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [3, 0, 3]
+        }
+      ]
+    }
+  ]
+}

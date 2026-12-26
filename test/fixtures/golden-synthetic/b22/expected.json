@@ -1,0 +1,489 @@
+{
+  "description": "Reference inventories of model.json from an independent LCA program, all switches off. Columns in the order of the sections; two columns may share a name.",
+  "cases": [
+    {
+      "experiment": "B22",
+      "product": "B22-P",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "B22-P"],
+      "rows": [
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg",
+          "values": [3, 3]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [100, 100]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "unit": "g",
+          "values": [500, 500]
+        }
+      ]
+    },
+    {
+      "experiment": "B22",
+      "product": "B22-P",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "B22-P"],
+      "indicator": "Characterization",
+      "category": "B22-GW",
+      "perSubCompartment": false,
+      "cutoff": 0,
+      "rows": [
+        {
+          "substance": "Total of all compartments",
+          "compartment": "",
+          "unit": "kg CO2 eq",
+          "values": [14.8, 14.8]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "kg CO2 eq",
+          "values": [12, 12]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "kg CO2 eq",
+          "values": [2.8, 2.8]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "unit": "kg CO2 eq",
+          "values": [0, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B22",
+      "product": "B22-P",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "B22-P"],
+      "indicator": "Characterization",
+      "category": "B22-GW",
+      "perSubCompartment": true,
+      "cutoff": 0,
+      "rows": [
+        {
+          "substance": "Total of all compartments",
+          "compartment": "",
+          "subCompartment": "",
+          "unit": "kg CO2 eq",
+          "values": [14.8, 14.8]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "subCompartment": "high. pop.",
+          "unit": "kg CO2 eq",
+          "values": [10, 10]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "subCompartment": "low. pop.",
+          "unit": "kg CO2 eq",
+          "values": [2, 2]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "subCompartment": "",
+          "unit": "kg CO2 eq",
+          "values": [2.8, 2.8]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "subCompartment": "",
+          "unit": "kg CO2 eq",
+          "values": [0, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B22",
+      "product": "B22-P",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "B22-P"],
+      "indicator": "Damage assessment",
+      "category": "B22-D",
+      "perSubCompartment": false,
+      "cutoff": 0,
+      "rows": [
+        {
+          "substance": "Total of all compartments",
+          "compartment": "",
+          "unit": "B22 dmg",
+          "values": [29.6, 29.6]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "B22 dmg",
+          "values": [24, 24]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "B22 dmg",
+          "values": [5.6, 5.6]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "unit": "B22 dmg",
+          "values": [0, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B22",
+      "product": "B22-P",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "B22-P"],
+      "indicator": "Damage assessment",
+      "category": "B22-D",
+      "perSubCompartment": true,
+      "cutoff": 0,
+      "rows": [
+        {
+          "substance": "Total of all compartments",
+          "compartment": "",
+          "subCompartment": "",
+          "unit": "B22 dmg",
+          "values": [29.6, 29.6]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "subCompartment": "high. pop.",
+          "unit": "B22 dmg",
+          "values": [20, 20]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "subCompartment": "low. pop.",
+          "unit": "B22 dmg",
+          "values": [4, 4]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "subCompartment": "",
+          "unit": "B22 dmg",
+          "values": [5.6, 5.6]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "subCompartment": "",
+          "unit": "B22 dmg",
+          "values": [0, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B22",
+      "product": "B22-P",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "B22-P"],
+      "indicator": "Normalization",
+      "category": "B22-D",
+      "perSubCompartment": false,
+      "cutoff": 0,
+      "rows": [
+        {
+          "substance": "Total of all compartments",
+          "compartment": "",
+          "unit": "",
+          "values": [14.8, 14.8]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "",
+          "values": [12, 12]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "",
+          "values": [2.8, 2.8]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "unit": "",
+          "values": [0, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B22",
+      "product": "B22-P",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "B22-P"],
+      "indicator": "Normalization",
+      "category": "B22-D",
+      "perSubCompartment": true,
+      "cutoff": 0,
+      "rows": [
+        {
+          "substance": "Total of all compartments",
+          "compartment": "",
+          "subCompartment": "",
+          "unit": "",
+          "values": [14.8, 14.8]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "subCompartment": "high. pop.",
+          "unit": "",
+          "values": [10, 10]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "subCompartment": "low. pop.",
+          "unit": "",
+          "values": [2, 2]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "subCompartment": "",
+          "unit": "",
+          "values": [2.8, 2.8]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "subCompartment": "",
+          "unit": "",
+          "values": [0, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B22",
+      "product": "B22-P",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "B22-P"],
+      "indicator": "Weighting",
+      "category": "B22-D",
+      "perSubCompartment": false,
+      "cutoff": 0,
+      "rows": [
+        {
+          "substance": "Total of all compartments",
+          "compartment": "",
+          "unit": "Pt",
+          "values": [148, 148]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "Pt",
+          "values": [120, 120]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "Pt",
+          "values": [28, 28]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "unit": "Pt",
+          "values": [0, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B22",
+      "product": "B22-P",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "B22-P"],
+      "indicator": "Weighting",
+      "category": "B22-D",
+      "perSubCompartment": true,
+      "cutoff": 0,
+      "rows": [
+        {
+          "substance": "Total of all compartments",
+          "compartment": "",
+          "subCompartment": "",
+          "unit": "Pt",
+          "values": [148, 148]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "subCompartment": "high. pop.",
+          "unit": "Pt",
+          "values": [100, 100]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "subCompartment": "low. pop.",
+          "unit": "Pt",
+          "values": [20, 20]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "subCompartment": "",
+          "unit": "Pt",
+          "values": [28, 28]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "subCompartment": "",
+          "unit": "Pt",
+          "values": [0, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B22",
+      "product": "B22-P",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "B22-P"],
+      "indicator": "Single score",
+      "perSubCompartment": false,
+      "cutoff": 0,
+      "rows": [
+        {
+          "substance": "Total of all compartments",
+          "compartment": "",
+          "unit": "Pt",
+          "values": [148, 148]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "unit": "Pt",
+          "values": [120, 120]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "unit": "Pt",
+          "values": [28, 28]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "unit": "Pt",
+          "values": [0, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B22",
+      "product": "B22-P",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "B22-P"],
+      "indicator": "Single score",
+      "perSubCompartment": true,
+      "cutoff": 0,
+      "rows": [
+        {
+          "substance": "Total of all compartments",
+          "compartment": "",
+          "subCompartment": "",
+          "unit": "Pt",
+          "values": [148, 148]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "subCompartment": "high. pop.",
+          "unit": "Pt",
+          "values": [100, 100]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "subCompartment": "low. pop.",
+          "unit": "Pt",
+          "values": [20, 20]
+        },
+        {
+          "substance": "Methane, fossil",
+          "compartment": "Air",
+          "subCompartment": "",
+          "unit": "Pt",
+          "values": [28, 28]
+        },
+        {
+          "substance": "Sulfur dioxide",
+          "compartment": "Air",
+          "subCompartment": "",
+          "unit": "Pt",
+          "values": [0, 0]
+        }
+      ]
+    },
+    {
+      "experiment": "B22",
+      "product": "B22-P",
+      "amount": 1,
+      "unit": "kg",
+      "columns": ["Total", "B22-P"],
+      "indicator": "Characterization",
+      "category": "B22-GW",
+      "perSubCompartment": true,
+      "cutoff": 20,
+      "rows": [
+        {
+          "substance": "Total of all compartments",
+          "compartment": "",
+          "subCompartment": "",
+          "unit": "kg CO2 eq",
+          "values": [14.8, 14.8]
+        },
+        {
+          "substance": "Remaining substances",
+          "compartment": "",
+          "subCompartment": "",
+          "unit": "kg CO2 eq",
+          "values": [4.8, 4.8]
+        },
+        {
+          "substance": "Carbon dioxide, fossil",
+          "compartment": "Air",
+          "subCompartment": "high. pop.",
+          "unit": "kg CO2 eq",
+          "values": [10, 10]
+        }
+      ]
+    }
+  ]
+}

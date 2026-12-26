@@ -1,0 +1,131 @@
+.st-editor {
+  overflow-y: auto;
+}
+
+.st-editor .toolbar h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.st-unsaved {
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+}
+
+.st-note,
+.st-hint,
+.st-empty {
+  margin: 4px 0 8px;
+  font-size: 12px;
+}
+
+.st-block {
+  margin: 0 0 16px;
+  padding: 8px 12px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.st-block legend {
+  padding: 0 6px;
+  font-weight: 600;
+}
+
+.st-product {
+  display: grid;
+  grid-template-columns: minmax(180px, 2fr) 110px 120px minmax(120px, 1fr);
+  gap: 8px 12px;
+}
+
+.st-wide {
+  grid-column: 1 / -1;
+}
+
+.st-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.st-row-main {
+  display: grid;
+  grid-template-columns: minmax(200px, 3fr) 110px 110px auto auto auto auto;
+  gap: 6px;
+  align-items: center;
+}
+
+.st-comment {
+  font-size: 12px;
+}
+
+.st-uncertainty {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  padding: 6px 8px;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+}
+
+.st-section-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.st-sum {
+  font-size: 12px;
+  color: var(--color-muted);
+}
+
+.st-sum-off {
+  color: var(--color-error);
+  font-weight: 600;
+}
+
+.st-picker {
+  position: relative;
+}
+
+.st-picker .input {
+  width: 100%;
+}
+
+.st-suggest {
+  position: absolute;
+  z-index: 20;
+  top: 100%;
+  left: 0;
+  right: 0;
+  max-height: 240px;
+  margin: 2px 0 0;
+  padding: 2px 0;
+  overflow-y: auto;
+  list-style: none;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-pop);
+}
+
+.st-suggest li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.st-suggest li:hover,
+.st-suggest .st-suggest-active {
+  background: var(--color-row-hover);
+}
+
+/* A name-only line (a life cycle's end of life): no amount, unit or uncertainty. */
+.st-row-name-only {
+  grid-template-columns: minmax(200px, 1fr) auto auto auto;
+}
