@@ -1,5 +1,7 @@
 # Architecture
 
+The design on one page. The [project map](project-map.md) goes down to files and functions.
+
 ```
  src/renderer  (React)          the window: screens, charts, no file or network access
       │  window.lca, typed calls

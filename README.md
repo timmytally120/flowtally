@@ -7,6 +7,8 @@ A desktop application for life cycle assessment (LCA), with a calculation engine
 
 Licence: [MIT](LICENSE). No LCA database or impact assessment method is included; you import your own.
 
+New here? The [user guide](docs/user-guide.md) shows the app in ten minutes, and the [project map](docs/project-map.md) shows where everything is in the code.
+
 ## Quick start
 
 You need [Node.js](https://nodejs.org) 22.13 or later. No compiler is needed.
@@ -128,17 +130,17 @@ If you change `src/core/engine/`, add the test with the expected numbers first.
 
 ## Where things are
 
-| Folder          | Content                                                                                                                                                      |
-| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `src/core/`     | Pure TypeScript: `model/`, `engine/`, `io/` (importers), `mapping/`, `ai/`                                                                                   |
-| `src/main/`     | The Electron main process: database, workers, IPC                                                                                                            |
-| `src/preload/`  | The typed bridge between the two                                                                                                                             |
-| `src/renderer/` | The React user interface                                                                                                                                     |
-| `src/shared/`   | The IPC contract                                                                                                                                             |
-| `scripts/`      | Command-line tools (`engine`, `calc`, `import`, `mapping`, `demo-db`, …)                                                                                     |
-| `examples/`     | The example above                                                                                                                                            |
-| `test/`, `e2e/` | Fixtures, test helpers and end-to-end tests                                                                                                                  |
-| `docs/`         | [Calculation](docs/calculation.md), [impact methods](docs/impact-methods.md), [import formats](docs/import-formats.md), [architecture](docs/architecture.md) |
+| Folder          | Content                                                                                                                                                                                                                            |
+| --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `src/core/`     | Pure TypeScript: `model/`, `engine/`, `io/` (importers), `mapping/`, `ai/`                                                                                                                                                         |
+| `src/main/`     | The Electron main process: database, workers, IPC                                                                                                                                                                                  |
+| `src/preload/`  | The typed bridge between the two                                                                                                                                                                                                   |
+| `src/renderer/` | The React user interface                                                                                                                                                                                                           |
+| `src/shared/`   | The IPC contract                                                                                                                                                                                                                   |
+| `scripts/`      | Command-line tools (`engine`, `calc`, `import`, `mapping`, `demo-db`, …)                                                                                                                                                           |
+| `examples/`     | The example above                                                                                                                                                                                                                  |
+| `test/`, `e2e/` | Fixtures, test helpers and end-to-end tests                                                                                                                                                                                        |
+| `docs/`         | [User guide](docs/user-guide.md), [project map](docs/project-map.md), [calculation](docs/calculation.md), [impact methods](docs/impact-methods.md), [import formats](docs/import-formats.md), [architecture](docs/architecture.md) |
 
 ## Known limits
 
